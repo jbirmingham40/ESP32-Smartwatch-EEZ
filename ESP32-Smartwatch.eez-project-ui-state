@@ -1,0 +1,3805 @@
+{
+  "navigation": {
+    "selectedUserPageObject": "[ESP32-Smartwatch.eez-project]:/userPages/5",
+    "selectedUserWidgetObject": "[ESP32-Smartwatch.eez-project]:/userWidgets/0",
+    "selectedActionObject": "[ESP32-Smartwatch.eez-project]:/actions/50",
+    "selectedGlobalVariableObject": "[ESP32-Smartwatch.eez-project]:/variables/globalVariables/174",
+    "selectedFontObject": "[ESP32-Smartwatch.eez-project]:/fonts/8",
+    "selectedBitmapObject": "[ESP32-Smartwatch.eez-project]:/bitmaps/114",
+    "subnavigationSelectedItems": {
+      "variables-tab/sub-navigation/selected-item": "Global"
+    }
+  },
+  "layoutModel": {
+    "rootEditor": {
+      "version": 115,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [
+          {
+            "type": "border",
+            "location": "top",
+            "children": []
+          },
+          {
+            "type": "border",
+            "selected": 2,
+            "size": 265.5,
+            "location": "right",
+            "children": [
+              {
+                "type": "tab",
+                "id": "styles",
+                "name": "Styles",
+                "component": "styles",
+                "enableClose": false,
+                "icon": "material:format_color_fill"
+              },
+              {
+                "type": "tab",
+                "id": "fonts",
+                "name": "Fonts",
+                "component": "fonts",
+                "enableClose": false,
+                "icon": "material:font_download"
+              },
+              {
+                "type": "tab",
+                "id": "bitmaps",
+                "name": "Bitmaps",
+                "component": "bitmaps",
+                "enableClose": false,
+                "icon": "material:image"
+              },
+              {
+                "type": "tab",
+                "id": "themes",
+                "name": "Themes",
+                "component": "themesSideView",
+                "enableClose": false,
+                "icon": "svg:palette"
+              },
+              {
+                "type": "tab",
+                "id": "lvgl-groups",
+                "name": "Groups",
+                "component": "lvgl-groups",
+                "enableClose": false,
+                "icon": "material:view_compact"
+              },
+              {
+                "type": "tab",
+                "id": "BREAKPOINTS_PALETTE",
+                "name": "Breakpoints",
+                "component": "breakpointsPanel",
+                "enableClose": false,
+                "icon": "svg:breakpoints_panel"
+              }
+            ]
+          },
+          {
+            "type": "border",
+            "selected": 0,
+            "size": 123.5,
+            "location": "bottom",
+            "children": [
+              {
+                "type": "tab",
+                "id": "CHECKS",
+                "name": "Checks",
+                "component": "checksMessages",
+                "enableClose": false
+              },
+              {
+                "type": "tab",
+                "id": "OUTPUT",
+                "name": "Output",
+                "component": "outputMessages",
+                "enableClose": false
+              },
+              {
+                "type": "tab",
+                "id": "SEARCH",
+                "name": "Search",
+                "component": "search",
+                "enableClose": false
+              },
+              {
+                "type": "tab",
+                "id": "REFERENCES",
+                "name": "References",
+                "component": "references",
+                "enableClose": false
+              }
+            ]
+          },
+          {
+            "type": "border",
+            "size": 240,
+            "location": "left",
+            "children": [
+              {
+                "type": "tab",
+                "id": "changes",
+                "name": "Changes",
+                "component": "changes",
+                "enableClose": false,
+                "icon": "svg:changes"
+              }
+            ]
+          }
+        ],
+        "layout": {
+          "type": "row",
+          "id": "#7ad539f0-4f29-4d0b-a1e3-638b64e0f111",
+          "children": [
+            {
+              "type": "row",
+              "id": "#672ab051-03c9-4674-a6e0-a03f45601ff3",
+              "weight": 26.141736854779403,
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#112016d4-44aa-4451-9121-80decbd08aca",
+                  "weight": 1.0809536909309143,
+                  "enableClose": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "PAGES",
+                      "name": "Pages",
+                      "component": "pages",
+                      "enableClose": false,
+                      "icon": "svg:pages"
+                    },
+                    {
+                      "type": "tab",
+                      "id": "WIDGETS",
+                      "name": "User Widgets",
+                      "component": "widgets",
+                      "enableClose": false,
+                      "icon": "svg:user_widgets"
+                    },
+                    {
+                      "type": "tab",
+                      "id": "ACTIONS",
+                      "name": "User Actions",
+                      "component": "actions",
+                      "enableClose": false,
+                      "icon": "material:code"
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#80c8c5cc-f5cc-44af-a8ab-272b165ac2d9",
+                  "weight": 0.9225077101755687,
+                  "enableClose": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#446336e7-f31c-46fb-a565-14f3208357f5",
+                      "name": "Widgets Structure",
+                      "component": "flow-structure",
+                      "enableClose": false,
+                      "icon": "svg:hierarchy"
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#111d0588-0cfe-448a-b45a-eb7df4cb8ede",
+                  "weight": 0.9965385988935215,
+                  "enableClose": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "VARIABLES",
+                      "name": "Variables",
+                      "component": "variables",
+                      "enableClose": false,
+                      "icon": "svg:variable"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tabset",
+              "id": "EDITORS",
+              "weight": 48.11036569047383,
+              "enableDeleteWhenEmpty": false,
+              "enableClose": false,
+              "children": [
+                {
+                  "type": "tab",
+                  "id": "#6c640b80-d745-444b-aa8c-08397773d8f0",
+                  "name": "WifiSettings",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/5",
+                    "permanent": false
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#5bdb3d8f-4fa1-44c2-9d69-1da71fd1860e",
+                  "name": "IncomingCall",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/17",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#a05d6adb-30bc-4e9d-9f61-24e1467c7e1a",
+                  "name": "acceptCall",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/actions/22",
+                    "permanent": false
+                  },
+                  "icon": "material:code"
+                },
+                {
+                  "type": "tab",
+                  "id": "#cea08f82-a768-4feb-9675-70d95dd4c5d4",
+                  "name": "Calendar",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/19",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#4c1bbf50-7f00-400a-876e-a4dd6b2fc5b0",
+                  "name": "Media",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/4",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#33e0cba4-59b7-4db4-99a2-f4a1f7facc6e",
+                  "name": "Applications",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/1",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#b033b308-b821-4595-8834-001130f4cd97",
+                  "name": "WeatherSettings",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/7",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#75247a2d-9b34-4dc1-9f4e-698ea5e6414a",
+                  "name": "Timer",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/12",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#db12d7e0-ab44-49e5-a1a8-e21ce2b4c3c2",
+                  "name": "activateAlarm",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/actions/8",
+                    "permanent": true
+                  },
+                  "icon": "material:code"
+                },
+                {
+                  "type": "tab",
+                  "id": "#31968745-2ed3-489a-8852-af86b299fb15",
+                  "name": "snoozeAlarm",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/actions/2",
+                    "permanent": true
+                  },
+                  "icon": "material:code"
+                },
+                {
+                  "type": "tab",
+                  "id": "#3568d541-6151-4078-84fa-d001ba1cea30",
+                  "name": "AlarmTriggered",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/1",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#54b0d408-9641-476f-b355-e2910cf048d7",
+                  "name": "Main",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/0",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#99056a6d-e954-4bba-a629-f8f575347fba",
+                  "name": "Calculator",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/8",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                }
+              ],
+              "active": true
+            },
+            {
+              "type": "row",
+              "id": "#da868068-d2d7-485b-b5b0-1f4fb29ddba7",
+              "weight": 25.747897454746806,
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#2590688f-6a9a-4435-929c-b3533a91d170",
+                  "weight": 1.8224299065420562,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "PROPERTIES",
+                      "name": "Properties",
+                      "component": "propertiesPanel",
+                      "enableClose": false,
+                      "icon": "svg:properties"
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#d1a3c634-8b7a-448f-8209-cd8739fe8f1f",
+                  "weight": 1.1775700934579438,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "COMPONENTS_PALETTE",
+                      "name": "Components Palette",
+                      "component": "componentsPalette",
+                      "enableClose": false,
+                      "icon": "svg:components"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "rootEditorForIEXT": {
+      "version": 5,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [
+          {
+            "type": "border",
+            "location": "top",
+            "children": []
+          },
+          {
+            "type": "border",
+            "size": 240,
+            "location": "right",
+            "children": []
+          },
+          {
+            "type": "border",
+            "location": "bottom",
+            "children": [
+              {
+                "type": "tab",
+                "id": "CHECKS",
+                "name": "Checks",
+                "component": "checksMessages",
+                "enableClose": false
+              },
+              {
+                "type": "tab",
+                "id": "OUTPUT",
+                "name": "Output",
+                "component": "outputMessages",
+                "enableClose": false
+              },
+              {
+                "type": "tab",
+                "id": "SEARCH",
+                "name": "Search",
+                "component": "search",
+                "enableClose": false
+              },
+              {
+                "type": "tab",
+                "id": "REFERENCES",
+                "name": "References",
+                "component": "references",
+                "enableClose": false
+              }
+            ]
+          },
+          {
+            "type": "border",
+            "size": 240,
+            "location": "left",
+            "children": [
+              {
+                "type": "tab",
+                "id": "changes",
+                "name": "Changes",
+                "component": "changes",
+                "enableClose": false,
+                "icon": "svg:changes"
+              }
+            ]
+          }
+        ],
+        "layout": {
+          "type": "row",
+          "id": "#40838e12-2ad3-4924-b5a7-9f00257efb57",
+          "children": [
+            {
+              "type": "tabset",
+              "id": "#16ceef11-f8b4-47a4-8743-200dd40920a2",
+              "weight": 0,
+              "enableClose": false,
+              "children": [
+                {
+                  "type": "tab",
+                  "id": "iext",
+                  "name": "IEXT",
+                  "component": "extension-definitions",
+                  "enableClose": false,
+                  "icon": "material:extension"
+                }
+              ]
+            },
+            {
+              "type": "tabset",
+              "id": "EDITORS",
+              "weight": 1,
+              "selected": -1,
+              "enableDeleteWhenEmpty": false,
+              "enableClose": false,
+              "children": []
+            },
+            {
+              "type": "tabset",
+              "id": "#17fc1430-2b4f-4ca9-9703-4a6297e01286",
+              "weight": 0,
+              "children": [
+                {
+                  "type": "tab",
+                  "id": "PROPERTIES",
+                  "name": "Properties",
+                  "component": "propertiesPanel",
+                  "enableClose": false,
+                  "icon": "svg:properties"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "rootRuntime": {
+      "version": 54,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#fc3141fe-734b-474b-ac29-e5b655ce068f",
+          "children": [
+            {
+              "type": "row",
+              "id": "#b24e0d90-b4c5-4f11-a00e-2cedc304f31e",
+              "weight": 0.1856041851711046,
+              "width": 277,
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#0fb1590b-58e0-4c32-b76b-aa2abadceb51",
+                  "weight": 1,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "PAGES",
+                      "name": "Pages",
+                      "component": "pages",
+                      "enableClose": false,
+                      "icon": "svg:pages"
+                    },
+                    {
+                      "type": "tab",
+                      "id": "WIDGETS",
+                      "name": "User Widgets",
+                      "component": "widgets",
+                      "enableClose": false,
+                      "icon": "svg:user_widgets"
+                    },
+                    {
+                      "type": "tab",
+                      "id": "ACTIONS",
+                      "name": "User Actions",
+                      "component": "actions",
+                      "enableClose": false,
+                      "icon": "material:code"
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#32e8b054-580c-4052-b65f-1f9d3159831a",
+                  "weight": 1.4602184087363494,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#55351dbb-2f18-49c7-ad27-62dd4adc2fa6",
+                      "name": "Active Flows",
+                      "component": "active-flows",
+                      "enableClose": false,
+                      "icon": "svg:active_flows_panel"
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#58fefa89-808a-4bb8-910b-0d7b028628d7",
+                  "weight": 1.5397815912636506,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#3c7bc7cd-a4ef-4100-a1ad-a3a986fdfb51",
+                      "name": "Watch",
+                      "component": "watch",
+                      "enableClose": false,
+                      "icon": "svg:watch_panel"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "tabset",
+              "id": "RUNTIME-EDITORS",
+              "weight": 0.637843828892068,
+              "selected": 1,
+              "enableDeleteWhenEmpty": false,
+              "enableClose": false,
+              "children": [
+                {
+                  "type": "tab",
+                  "id": "#13574851-ebbd-425b-838b-25f0237386b0",
+                  "name": "incrementStopWatch",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/actions/11",
+                    "permanent": false
+                  },
+                  "icon": "material:code"
+                },
+                {
+                  "type": "tab",
+                  "id": "#23723dbd-190c-433d-ac6c-12cce03ba763",
+                  "name": "Applications",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/0",
+                    "permanent": false
+                  },
+                  "icon": "svg:page"
+                },
+                {
+                  "type": "tab",
+                  "id": "#81499cd4-4d63-4c4b-84d9-bfb866cdb39f",
+                  "name": "Timer",
+                  "component": "editor",
+                  "config": {
+                    "objectPath": "[ESP32-Smartwatch.eez-project]:/userPages/10",
+                    "permanent": true
+                  },
+                  "icon": "svg:page"
+                }
+              ],
+              "active": true
+            },
+            {
+              "type": "row",
+              "id": "#34187e45-f9d3-4ffa-885c-02a0654fbf8e",
+              "weight": 0.1765519859368263,
+              "width": 266,
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#d0d87c1c-3d53-44ef-8414-6b1e04e95a56",
+                  "weight": 1,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#c97cd886-9bfc-4e19-961e-b73f0e4eaffd",
+                      "name": "Queue",
+                      "component": "queue",
+                      "enableClose": false,
+                      "icon": "svg:queue_panel"
+                    },
+                    {
+                      "type": "tab",
+                      "id": "BREAKPOINTS_PALETTE",
+                      "name": "Breakpoints",
+                      "component": "breakpointsPanel",
+                      "enableClose": false,
+                      "icon": "svg:breakpoints_panel"
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#3c3f44fd-a6a6-4aad-bb6c-bb7d2e079661",
+                  "weight": 2,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "DEBUGGER_LOGS",
+                      "name": "Logs",
+                      "component": "logs",
+                      "enableClose": false,
+                      "icon": "svg:log"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "bitmaps": {
+      "version": 2,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#17ec98a1-d417-442c-b008-eaa0617dd600",
+          "children": [
+            {
+              "type": "row",
+              "id": "#b4f3be15-7a35-407c-a5d5-6934e1b5d6e1",
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#6adc3b9d-6f57-4bc4-baf7-61c4d14c756e",
+                  "weight": 64.97584541062803,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#b6b1e3a3-4a08-40a4-b778-fe50b7ebcf99",
+                      "name": "Bitmaps",
+                      "component": "bitmaps",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#d179c79d-c638-493f-a87e-92b874fa6f5c",
+                  "weight": 35.02415458937198,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#fb468957-c742-4915-a1fd-1e041045bc19",
+                      "name": "Preview",
+                      "component": "preview",
+                      "enableClose": false
+                    }
+                  ],
+                  "active": true
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "fonts": {
+      "version": 1,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#61d7b1f4-1af0-4cc0-bef5-ac5afd44675b",
+          "children": [
+            {
+              "type": "tabset",
+              "id": "#e3e811cf-1bbf-4cd1-94db-3f19e44bf970",
+              "enableDrop": false,
+              "enableDrag": false,
+              "enableClose": false,
+              "enableTabStrip": false,
+              "children": [
+                {
+                  "type": "tab",
+                  "id": "#9c45b5c0-5f2d-40c0-9f32-b80e3cb64050",
+                  "component": "glyphs",
+                  "enableClose": false
+                }
+              ]
+            },
+            {
+              "type": "tabset",
+              "id": "#13d4d26a-007b-4ac0-83a8-259ea886e910",
+              "enableDrop": false,
+              "enableDrag": false,
+              "enableClose": false,
+              "enableTabStrip": false,
+              "children": [
+                {
+                  "type": "tab",
+                  "id": "#fe0eabc5-387f-42a5-b423-ea7ee19aa0f1",
+                  "component": "editor",
+                  "enableClose": false
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "scpi": {
+      "version": 3,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#457e8184-58d3-4379-9dcf-35af8ca9da3d",
+          "children": [
+            {
+              "type": "row",
+              "id": "#2c6c4a22-ed4d-42cc-92c3-7b18f512a8b7",
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#18b9cd30-f1c9-4c5b-b9c5-d014763f231a",
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "SCPI_SUBSYSTEMS",
+                      "name": "Subsystems",
+                      "component": "subsystems",
+                      "enableClose": false
+                    },
+                    {
+                      "type": "tab",
+                      "id": "SCPI_ENUMS",
+                      "name": "Enums",
+                      "component": "enums",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#7a82694f-b6b2-4d66-aa05-d9833daea70a",
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "SCPI_COMMANDS",
+                      "name": "Commands",
+                      "component": "commands",
+                      "enableClose": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "styles": {
+      "version": 2,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#3943e26c-20b4-4022-8ea8-8189dc66c46e",
+          "children": [
+            {
+              "type": "row",
+              "id": "#715ac97c-98f1-47de-84a7-c45c2b166c6d",
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#ac6f1966-92d6-43db-a036-c8626cba38f5",
+                  "weight": 75,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#e6b831b6-a39d-447d-92bf-47701aa84356",
+                      "name": "Styles",
+                      "component": "styles",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#db0052b4-c9d7-4952-bf14-3856b4897e90",
+                  "weight": 25,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#e234f82b-610d-46f8-a96b-49af7e2b4669",
+                      "name": "Preview",
+                      "component": "preview",
+                      "enableClose": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "lvglStyles": {
+      "version": 1,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#ec13e3e1-0fcb-4e1e-ba28-93fe7088de61",
+          "children": [
+            {
+              "type": "row",
+              "id": "#af55668d-7fda-466a-9ec0-e0f448f58b76",
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#840b0abf-a8c8-43ee-abc6-882539059b2b",
+                  "weight": 75,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#d82388ae-5abe-4c93-98de-a749ebed516a",
+                      "name": "Styles",
+                      "component": "styles",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#f4a82453-c251-41f1-8cb3-5091665d2d14",
+                  "weight": 25,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#38e334ae-9a62-4bb7-8bba-407fbd7b2666",
+                      "name": "Preview",
+                      "component": "preview",
+                      "enableClose": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "themes": {
+      "version": 1,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#c926c6bb-150e-4e10-a221-c393521b2895",
+          "children": [
+            {
+              "type": "row",
+              "id": "#b33ce09d-c0be-482d-a320-8cd8f8fc06d7",
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#dd4626ac-572a-4ced-9f13-d648c97f4dbf",
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#1edd0fab-f136-436f-ba51-5eedae9f41d5",
+                      "component": "themes",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#85f27adf-9301-40df-9122-bbdc9abbc4d2",
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": false,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#0508f322-1a75-4e11-9523-c99c9dd08b80",
+                      "component": "colors",
+                      "enableClose": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "texts": {
+      "version": 7,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#6f74216c-4002-441a-8537-335ecb1a11e4",
+          "children": [
+            {
+              "type": "row",
+              "id": "#37cc9cfd-2950-4e8f-986a-cd35816b1553",
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#58813504-b1b8-4d12-884a-44e6dad7910d",
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "TEXT_RESOURCES",
+                      "name": "Text resources",
+                      "component": "resources",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#c8955997-e417-477f-9064-ae8c8bce54cf",
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "LANGUAGES",
+                      "name": "Languages",
+                      "component": "languages",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#e2075c26-b41c-4e49-8571-b1756d960453",
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "TEXTS_STATISTICS",
+                      "name": "Statistics",
+                      "component": "statistics",
+                      "enableClose": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "lvglGroups": {
+      "version": 3,
+      "json": {
+        "global": {
+          "splitterSize": 4,
+          "splitterExtra": 4,
+          "tabEnableRename": false,
+          "borderEnableAutoHide": true
+        },
+        "borders": [],
+        "layout": {
+          "type": "row",
+          "id": "#1ccf67a0-52d5-4f5a-8bed-744b7c798b3e",
+          "children": [
+            {
+              "type": "row",
+              "id": "#ea753795-8086-4d71-bd16-5ef127ceca95",
+              "children": [
+                {
+                  "type": "tabset",
+                  "id": "#0cda03c6-eb80-45c5-b3fd-db2e109f6e23",
+                  "weight": 50,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": true,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#36eca327-e4ea-4e14-aa35-aa14b9909418",
+                      "name": "Groups",
+                      "component": "groups",
+                      "enableClose": false
+                    }
+                  ]
+                },
+                {
+                  "type": "tabset",
+                  "id": "#0df3b71a-7272-4b20-b9d8-ff3bf10e00bf",
+                  "weight": 50,
+                  "enableDrop": false,
+                  "enableDrag": false,
+                  "enableClose": false,
+                  "enableTabStrip": true,
+                  "children": [
+                    {
+                      "type": "tab",
+                      "id": "#610baec5-82cb-4dea-8cb4-b53996a4a837",
+                      "name": "Group Widgets",
+                      "component": "order",
+                      "enableClose": false
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "selectedBuildConfiguration": "Default",
+  "features": {},
+  "objects": {
+    "[EEZStudio_Demo.eez-project]:/userPages/0[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "3": {},
+          "6": {}
+        },
+        "8": {},
+        "11": {},
+        "12": {},
+        "13": {},
+        "17": {},
+        "20": {},
+        "24": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -1275.5,
+          "y": 57
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/0[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": -53,
+          "y": 274.5
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/1[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -236.292978515625,
+          "y": 136.85066175200518
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/1[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {
+            "0": {},
+            "2": {
+              "0": {}
+            }
+          },
+          "3": {}
+        },
+        "1": {},
+        "15": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -701,
+          "y": -62.5
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/2[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "2": {
+            "0": {
+              "$selected": true
+            }
+          }
+        },
+        "1": {},
+        "2": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -186,
+          "y": -372.5
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/2[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        },
+        "1": {
+          "$selected": true
+        },
+        "2": {
+          "$selected": true
+        },
+        "3": {
+          "$selected": true
+        },
+        "4": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -236.86767578125,
+          "y": 179.47079467773438
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/3[flow-state]": {
+      "selection": {
+        "1": {
+          "$selected": true
+        },
+        "2": {}
+      },
+      "transform": {
+        "translate": {
+          "x": 59.166664315594645,
+          "y": -16.13411385483215
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/4[flow-state]": {
+      "selection": {
+        "1": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 15,
+          "y": -73
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userWidgets/0[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "3": {},
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -297,
+          "y": -197
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userWidgets/-1[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/-1[flow-state]": {
+      "selection": {
+        "1": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 59.166664315594645,
+          "y": -18.33333260483215
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/3[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "2": {
+            "1": {
+              "5": {
+                "$selected": true
+              }
+            }
+          }
+        },
+        "1": {},
+        "2": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -311.5,
+          "y": -379
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/4[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "2": {
+            "0": {}
+          }
+        },
+        "2": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -445,
+          "y": -296
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/5[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/6[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "2": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -353,
+          "y": -152
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/6[flow-state]": {
+      "selection": {
+        "0": {},
+        "2": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 397,
+          "y": -203
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/7[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 251,
+          "y": 145
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/5[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -353,
+          "y": -152
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/8[flow-state]": {
+      "selection": {
+        "0": {},
+        "3": {},
+        "4": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 42.400000000000006,
+          "y": 69
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/9[flow-state]": {
+      "selection": {
+        "2": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 289.99999999999994,
+          "y": -5
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/9[flow-state]": {
+      "selection": {
+        "3": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 284.99999999999994,
+          "y": -4
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/0[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "3": {},
+          "4": {},
+          "5": {}
+        },
+        "11": {},
+        "12": {},
+        "13": {},
+        "17": {},
+        "20": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -614,
+          "y": -224
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/7[flow-state]": {
+      "selection": {
+        "6": {},
+        "8": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -47.16333984375001,
+          "y": 80.51160156250012
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/8[flow-state]": {
+      "selection": {
+        "3": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 76,
+          "y": 52.17623046875006
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/3[flow-state]": {
+      "selection": {
+        "2": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 59.166664315594645,
+          "y": -16.13411385483215
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/5[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -152,
+          "y": -474
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/6[flow-state]": {
+      "selection": {
+        "6": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -410.9496875,
+          "y": -285.26953125
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/6[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 157,
+          "y": -323
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/2[flow-state]": {
+      "selection": {
+        "8": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 236.9216041811307,
+          "y": -164.64938838635243
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/5[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/4[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "0": {
+              "5": {}
+            }
+          }
+        },
+        "5": {},
+        "6": {},
+        "7": {},
+        "9": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 38.256503906249236,
+          "y": -543.643046875
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/3[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "2": {
+            "0": {},
+            "1": {}
+          }
+        },
+        "1": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -195.50000307957316,
+          "y": -452.032356182734
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/2[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "1": {
+              "$selected": true
+            }
+          },
+          "2": {
+            "0": {
+              "0": {},
+              "1": {
+                "0": {}
+              },
+              "2": {
+                "0": {}
+              },
+              "3": {
+                "0": {}
+              },
+              "4": {
+                "0": {}
+              },
+              "5": {
+                "0": {}
+              },
+              "6": {
+                "0": {}
+              },
+              "7": {
+                "0": {}
+              }
+            },
+            "1": {
+              "1": {
+                "1": {}
+              },
+              "2": {
+                "1": {}
+              },
+              "3": {
+                "1": {}
+              },
+              "4": {
+                "1": {}
+              },
+              "5": {
+                "1": {}
+              },
+              "6": {
+                "1": {}
+              },
+              "7": {
+                "1": {}
+              },
+              "8": {
+                "1": {}
+              },
+              "9": {
+                "1": {}
+              },
+              "10": {
+                "1": {}
+              }
+            },
+            "2": {}
+          },
+          "4": {}
+        },
+        "21": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -1208.5740737342817,
+          "y": 9.200366277453384
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[../../../Volumes/jbirmingham/Documents/eez-projects/EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/1[flow-state]": {
+      "selection": {
+        "0": {
+          "2": {
+            "5": {
+              "$selected": true
+            }
+          },
+          "3": {},
+          "4": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -549.315107133916,
+          "y": 93.98319281723298
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/10[flow-state]": {
+      "selection": {
+        "0": {}
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/7[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "2": {}
+        },
+        "1": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -355.4617816162108,
+          "y": -335.80006408691406
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userWidgets/1[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "$selected": true
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userWidgets/2[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/11[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 27.095000000000013,
+          "y": 92.2925
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/12[flow-state]": {
+      "selection": {
+        "0": {},
+        "3": {},
+        "9": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -733.5,
+          "y": 18
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/13[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/8[flow-state]": {
+      "selection": {
+        "0": {},
+        "1": {},
+        "2": {
+          "$selected": true
+        },
+        "3": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -201.46178161621083,
+          "y": -323.80006408691406
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/-1[flow-state]": {
+      "selection": {
+        "0": {
+          "3": {
+            "0": {
+              "0": {
+                "$selected": true
+              }
+            },
+            "2": {}
+          }
+        },
+        "1": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -463.4617816162109,
+          "y": -231.80006408691406
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/14[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/11[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/8[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/0[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {},
+          "3": {},
+          "4": {},
+          "5": {}
+        },
+        "11": {},
+        "12": {},
+        "13": {},
+        "17": {},
+        "20": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -131,
+          "y": -157
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/8[flow-state]": {
+      "selection": {
+        "0": {},
+        "3": {},
+        "4": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 42.400000000000006,
+          "y": 69
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/6[flow-state]": {
+      "selection": {
+        "0": {},
+        "2": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 397,
+          "y": -203
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/5[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {},
+          "4": {
+            "$selected": true
+          },
+          "5": {
+            "$selected": true
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -353,
+          "y": -152
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userWidgets/2[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userWidgets/1[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "$selected": true
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/2[flow-state]": {
+      "selection": {
+        "0": {
+          "3": {},
+          "4": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -1116,
+          "y": -279
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/1[flow-state]": {
+      "selection": {
+        "0": {
+          "2": {
+            "5": {}
+          },
+          "3": {},
+          "4": {}
+        },
+        "4": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -616,
+          "y": -28
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/2[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        },
+        "1": {
+          "$selected": true
+        },
+        "2": {
+          "$selected": true
+        },
+        "3": {
+          "$selected": true
+        },
+        "4": {
+          "$selected": true
+        },
+        "5": {
+          "$selected": true
+        },
+        "6": {
+          "$selected": true
+        },
+        "7": {
+          "$selected": true
+        },
+        "8": {
+          "$selected": true
+        },
+        "9": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 81.24951171875,
+          "y": 170.26907348632812
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/4[flow-state]": {
+      "selection": {
+        "0": {
+          "2": {
+            "0": {},
+            "3": {}
+          }
+        },
+        "2": {},
+        "5": {},
+        "6": {},
+        "7": {},
+        "9": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -1262.5,
+          "y": -307
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userPages/6[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {
+            "$selected": true
+          }
+        },
+        "2": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -375.87000000000035,
+          "y": 15
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/userWidgets/0[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo/EEZStudio_Demo.eez-project]:/actions/7[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/10[flow-state]": {
+      "selection": {
+        "0": {
+          "3": {}
+        },
+        "4": {},
+        "14": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -383,
+          "y": -281
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/17[flow-state]": {
+      "selection": {
+        "1": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 240
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/18[flow-state]": {
+      "selection": {
+        "1": {},
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": -96.09750000000008,
+          "y": 206.03
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/16[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/9[flow-state]": {
+      "selection": {
+        "0": {
+          "2": {
+            "0": {}
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userWidgets/3[flow-state]": {
+      "selection": {
+        "0": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userWidgets/4[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {},
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userWidgets/5[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {},
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/11[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "3": {
+            "$selected": true
+          },
+          "4": {},
+          "5": {}
+        },
+        "1": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -385,
+          "y": -169
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/19[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": -193,
+          "y": 175.5
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/20[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/21[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -3,
+          "y": -246.635
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/22[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -15.907499999999999,
+          "y": -294.28999999999985
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/15[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/userPages/12[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "2": {
+            "1": {
+              "$selected": true
+            }
+          },
+          "4": {
+            "0": {
+              "0": {}
+            },
+            "1": {}
+          },
+          "6": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -710,
+          "y": -270
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/23[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/24[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/25[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/26[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/27[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[EEZStudio_Demo.eez-project]:/actions/28[flow-state]": {
+      "selection": {
+        "23": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -394,
+          "y": -222
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/12[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "1": {},
+            "2": {
+              "0": {
+                "1": {
+                  "$selected": true
+                }
+              },
+              "1": {},
+              "2": {}
+            }
+          }
+        },
+        "6": {},
+        "9": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/14[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {},
+          "2": {
+            "2": {}
+          }
+        },
+        "9": {},
+        "14": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/32[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 295.2000732421875,
+          "y": 139.19998168945312
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/0[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/28[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        },
+        "2": {
+          "$selected": true
+        },
+        "3": {
+          "$selected": true
+        },
+        "4": {
+          "$selected": true
+        },
+        "5": {
+          "$selected": true
+        },
+        "6": {
+          "$selected": true
+        },
+        "7": {
+          "$selected": true
+        },
+        "8": {
+          "$selected": true
+        },
+        "9": {
+          "$selected": true
+        },
+        "10": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 465.9998779296875,
+          "y": 159.07066410064726
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/27[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 285.99993896484375,
+          "y": 148.2706763076785
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/31[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 295.2000732421875,
+          "y": 36.552747344970705
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/24[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/25[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/26[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/8[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {},
+          "2": {}
+        },
+        "3": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -955,
+          "y": -203
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/15[flow-state]": {
+      "selection": {
+        "0": {
+          "3": {
+            "1": {},
+            "2": {
+              "0": {
+                "0": {
+                  "$selected": true
+                }
+              },
+              "1": {},
+              "2": {}
+            }
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/0[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {},
+          "1": {
+            "0": {},
+            "1": {}
+          },
+          "7": {
+            "0": {
+              "$selected": true
+            }
+          }
+        },
+        "4": {},
+        "9": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -425,
+          "y": -184
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 1,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/1[flow-state]": {
+      "selection": {
+        "0": {},
+        "9": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -292,
+          "y": -331
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/13[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "1": {},
+            "2": {
+              "0": {
+                "1": {}
+              },
+              "1": {},
+              "2": {
+                "1": {
+                  "$selected": true
+                }
+              }
+            }
+          }
+        },
+        "5": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -62
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/2[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "0": {},
+            "1": {},
+            "2": {
+              "1": {
+                "1": {}
+              }
+            }
+          },
+          "1": {
+            "0": {},
+            "1": {}
+          }
+        },
+        "2": {},
+        "3": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -255,
+          "y": -275
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0.5,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/16[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "$selected": true
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -279,
+          "y": -337
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/3[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "0": {},
+            "2": {}
+          },
+          "1": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0.5,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/17[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "0": {}
+          },
+          "1": {
+            "$selected": true
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -247,
+          "y": -294
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/6[flow-state]": {
+      "selection": {
+        "0": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/-1[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/0[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "$selected": true
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/33[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/34[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/5[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "1": {
+              "$selected": true
+            },
+            "2": {}
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/35[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/36[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/37[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/4[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "0": {},
+            "1": {},
+            "2": {
+              "0": {},
+              "1": {}
+            }
+          }
+        },
+        "3": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -586,
+          "y": 238.79250000000002
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/9[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "1": {
+              "0": {
+                "2": {}
+              }
+            },
+            "4": {
+              "1": {}
+            }
+          }
+        },
+        "5": {
+          "$selected": true
+        },
+        "10": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -260,
+          "y": -211
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/11[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {},
+          "2": {},
+          "4": {
+            "$selected": true
+          },
+          "5": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/10[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {},
+          "4": {
+            "1": {}
+          },
+          "5": {
+            "1": {},
+            "$selected": true
+          }
+        },
+        "10": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/22[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/6[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "0": {
+              "2": {
+                "1": {}
+              },
+              "4": {
+                "0": {},
+                "1": {}
+              }
+            }
+          },
+          "2": {}
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/7[flow-state]": {
+      "selection": {
+        "0": {
+          "1": {
+            "0": {
+              "1": {
+                "0": {
+                  "$selected": true
+                }
+              }
+            },
+            "2": {}
+          },
+          "2": {}
+        },
+        "7": {}
+      },
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/11[flow-state]": {
+      "selection": {
+        "1": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 95.01499999999987,
+          "y": -549
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/38[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/39[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/19[flow-state]": {
+      "selection": {
+        "0": {
+          "5": {
+            "$selected": true
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -440.9829999999997,
+          "y": -264.315
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userPages/18[flow-state]": {
+      "selection": {
+        "0": {
+          "0": {
+            "0": {
+              "0": {},
+              "1": {}
+            }
+          }
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": -525,
+          "y": -218
+        },
+        "scale": 0.9
+      },
+      "timeline": {
+        "isEditorActive": false,
+        "position": 0,
+        "secondToPx": 200,
+        "scrollLeft": 0
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/1[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/7[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/3[flow-state]": {
+      "selection": {
+        "0": {
+          "$selected": true
+        },
+        "1": {
+          "$selected": true
+        },
+        "2": {
+          "$selected": true
+        },
+        "3": {
+          "$selected": true
+        },
+        "4": {
+          "$selected": true
+        },
+        "6": {},
+        "10": {}
+      },
+      "transform": {
+        "translate": {
+          "x": 161.5,
+          "y": 35.5
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/5[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 78,
+          "y": 304
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/4[flow-state]": {
+      "selection": {
+        "0": {},
+        "8": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 68,
+          "y": 7
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/6[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -274.845,
+          "y": -11
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/13[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -50,
+          "y": 96
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/10[flow-state]": {
+      "selection": {
+        "5": {
+          "$selected": true
+        }
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 288
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/9[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/2[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 570,
+          "y": -1.895000000000012
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/44[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/8[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/45[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": -358.60000000000014,
+          "y": -61
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/40[flow-state]": {
+      "selection": {
+        "$selected": true
+      },
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/1[flow-state]": {
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/2[flow-state]": {
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/3[flow-state]": {
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/4[flow-state]": {
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/userWidgets/5[flow-state]": {
+      "transform": {
+        "translate": {
+          "x": -206,
+          "y": -206
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/46[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/48[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/50[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    },
+    "[ESP32-Smartwatch.eez-project]:/actions/47[flow-state]": {
+      "selection": {},
+      "transform": {
+        "translate": {
+          "x": 0,
+          "y": 0
+        },
+        "scale": 1
+      }
+    }
+  },
+  "activeOutputSection": 0,
+  "searchPattern": "",
+  "searchMatchCase": false,
+  "searchMatchWholeWord": false,
+  "replaceEnabled": false,
+  "replaceText": "",
+  "pageEditorFrontFace": false,
+  "pageRuntimeFrontFace": true,
+  "breakpoints": {},
+  "watchExpressions": [],
+  "showComponentDescriptions": false,
+  "selectedRevisionHash": "unstaged",
+  "logsPanelFilter": "all",
+  "selectedStylePropertyName": "",
+  "lvglPart": "MAIN",
+  "lvglState": "DEFAULT",
+  "lvglExpandedPropertiesGroup": [
+    "TEXT",
+    "LAYOUT"
+  ],
+  "showInactiveFlowsInDebugger": true,
+  "globalFlowZoom": true,
+  "flowZoom": 0.9,
+  "implementationLanguage": "C"
+}
